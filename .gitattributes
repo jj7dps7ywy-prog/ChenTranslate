@@ -1,0 +1,10 @@
+# A worker's exact bytes are part of the packaged integrity manifest.
+*.py -text
+*.cs -text
+*.ps1 -text
+*.cmd text eol=crlf
+*.sha256 text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+# Vendored notices are compared against the exact upstream bytes.
+third_party/** -text
